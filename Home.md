@@ -13,9 +13,9 @@ We want to simplify following council meeting topics.
     * Getting the title of that document (1754):
         * http://santamonicacityca.iqm2.com/api/MeetingDoc/1754 
 
-**Parsed Data API**
-    * Get all agenda items
-        * http://counciltag.shariqtorres.name/api/agendas/?format=json
+**Parsed Data API:**
+* Get all agenda items
+    * http://counciltag.shariqtorres.name/api/agendas/?format=json
 
 **Ideas for tagging:**
 * word2vec -- Google's model --[Pretrained model](http://mccormickml.com/2016/04/12/googles-pretrained-word2vec-model-in-python/)
